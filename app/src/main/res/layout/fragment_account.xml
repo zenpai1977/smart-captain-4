@@ -55,17 +55,60 @@
             android:background="#1E1E1E"
             android:layout_marginBottom="16dp" />
 
-        <!-- UPI Payment Button -->
         <Button
             android:id="@+id/btnOpenUpi"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:backgroundTint="#1976D2"
-            android:text="Tap to Pay ₹9 via GPay / PhonePe"
+            android:text="Tap to Pay ₹9 Directly on GPay / UPI App"
             android:textColor="#FFFFFF"
             android:textStyle="bold"
             android:padding="12dp"
-            android:layout_marginBottom="16dp" />
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1A1D24"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Or Scan QR / Copy UPI ID to Pay:"
+                android:textColor="#AAAAAA"
+                android:textSize="13sp"
+                android:layout_marginBottom="10dp" />
+
+            <WebView
+                android:id="@+id/webViewQr"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtUpiId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UPI ID: yespay.mabs0391619ikit0679@yesbankltd"
+                android:textColor="#64B5F6"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnCopyUpi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#37474F"
+                android:text="Copy UPI ID"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
 
         <TextView
             android:layout_width="wrap_content"
